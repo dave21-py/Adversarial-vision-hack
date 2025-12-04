@@ -1,4 +1,4 @@
-### dversarial Attacks on Computer Vision
+### Adversarial Attacks on Computer Vision
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
@@ -13,7 +13,7 @@ By exploiting the mathematical gradients of the model, I successfully engineered
 
 #### The Experiments
 
-I conducted two distinct attacks to compare "Brute Force" vs. "Stealth" methodologies.
+I conducted two attacks to compare "Brute Force" vs. "Stealth" methodologies.
 
 ##### Experiment 1: The "Brute Force" Attack (FGSM)
 I used the **Fast Gradient Sign Method (FGSM)** with a high epsilon (`0.7`). This takes one massive step in the direction of the loss gradient.
@@ -32,10 +32,10 @@ I used an **Iterative Attack**. Instead of one big push, I applied **50 tiny nud
 
 *   **Result:** The AI classified the image as a **Chihuahua**.
 *   **Key Finding:** The AI was **100% Confident** in this wrong answer.
-*   **Visual Analysis:** To the human eye, the image still looks exactly like a Giant Panda. This creates a state of **Perceptual Indistinguishability**.
+*   **Visual Analysis:** To the human eye, the image still looks exactly like a Giant Panda.
 
 ![Iterative Result](panda_silent_attack.png)
-
+*(Note: Left is Original, Middle is Noise, Right is Adversarial Example)*
 ---
 
 #### Results Comparison
