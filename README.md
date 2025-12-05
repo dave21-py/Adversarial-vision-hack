@@ -2,20 +2,17 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
-![Status](https://img.shields.io/badge/Status-Complete-green)
 
-#### Executive Summary
+#### Summary
 This project demonstrates the fragility of modern Deep Learning Computer Vision systems (specifically **ResNet-50**) against **Adversarial Attacks**. 
 
 By exploiting the mathematical gradients of the model, I successfully engineered "poisoned" images that look identical to humans but are completely misclassified by the AI. This highlights a critical "White-Box" security vulnerability in autonomous systems (Self-Driving Cars, FaceID, Medical Imaging).
-
----
 
 #### The Experiments
 
 I conducted two attacks to compare "Brute Force" vs. "Stealth" methodologies.
 
-##### Experiment 1: The "Brute Force" Attack (FGSM)
+#### Experiment 1: The "Brute Force" Attack (FGSM)
 I used the **Fast Gradient Sign Method (FGSM)** with a high epsilon (`0.7`). This takes one massive step in the direction of the loss gradient.
 
 *   **Result:** The AI was fooled, switching from **Panda** to **Hog**.
@@ -36,6 +33,7 @@ I used an **Iterative Attack**. Instead of one big push, I applied **50 tiny nud
 
 ![Iterative Result](panda_silent_attack.png)
 *(Note: Left is Original, Middle is Noise, Right is Adversarial Example)*
+
 ---
 
 #### Results Comparison
