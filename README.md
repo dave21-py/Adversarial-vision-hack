@@ -10,7 +10,7 @@ By exploiting the mathematical gradients of the model, I successfully engineered
 
 #### The Experiments
 
-I conducted two attacks to compare "Brute Force" vs. "Stealth" methodologies.
+I conducted two attacks to compare "Visible" vs. "Invisible" methodologies.
 
 #### Experiment 1: The "Visible" Attack (FGSM)
 I used the **Fast Gradient Sign Method (FGSM)** with a high epsilon (`0.7`). This takes one massive step in the direction of the loss gradient.
