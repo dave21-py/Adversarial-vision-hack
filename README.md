@@ -12,7 +12,7 @@ By exploiting the mathematical gradients of the model, I successfully engineered
 
 I conducted two attacks to compare "Brute Force" vs. "Stealth" methodologies.
 
-#### Experiment 1: The "Brute Force" Attack (FGSM)
+#### Experiment 1: The "Visible" Attack (FGSM)
 I used the **Fast Gradient Sign Method (FGSM)** with a high epsilon (`0.7`). This takes one massive step in the direction of the loss gradient.
 
 *   **Result:** The AI was fooled, switching from **Panda** to **Hog**.
@@ -24,7 +24,7 @@ I used the **Fast Gradient Sign Method (FGSM)** with a high epsilon (`0.7`). Thi
 
 ---
 
-#### Experiment 2: The "Silent Killer" (Iterative FGSM / PGD)
+#### Experiment 2: The "Invisible" (Iterative FGSM)
 I used an **Iterative Attack**. Instead of one big push, I applied **50 tiny nudges** (`epsilon=0.05`) to the pixel values, optimizing the noise to be as effective as possible while remaining invisible.
 
 *   **Result:** The AI classified the image as a **Chihuahua**.
